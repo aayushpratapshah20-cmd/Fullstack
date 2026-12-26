@@ -1,0 +1,34 @@
+# EduSphere Workshop Week 4
+
+This workshop continues the Week 2 EduSphere project. The course cards now come from a `Courses` table, and the site supports course creation, editing, deletion, and optional image uploads.
+
+## Database setup
+
+Import `setup_courses.sql` into your student database once. It creates the `Courses` table and adds the three course records from the Week 2 project. It does not change the existing `Products` table.
+
+## Local run
+
+1. Copy `config.example.php` to `config.php` and enter your database login.
+2. Start the database tunnel in one terminal:
+
+   ```sh
+   ssh -p 50222 -N -L 3307:127.0.0.1:3306 <username>@fullstack.bicnepal.edu.np
+   ```
+
+3. Start PHP from this folder in a second terminal:
+
+   ```sh
+   php -S localhost:8000
+   ```
+
+4. Open `http://localhost:8000`.
+
+## Upload
+
+From this folder, upload the project to Week 4 with:
+
+```sh
+scp -P 50222 -r . <username>@fullstack.bicnepal.edu.np:~/workshops/week4/
+```
+
+Then open `https://fullstack-student.bicnepal.edu.np/~<username>/workshops/week4/`.
